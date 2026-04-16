@@ -1,0 +1,10 @@
+streamlit
+langchain
+langchain-openai
+langchain-community
+faiss-cpu
+python-dotenv
+pypdf
+Pillow
+transformers
+torch

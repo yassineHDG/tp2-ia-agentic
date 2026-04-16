@@ -1,0 +1,13 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Env
+.env
+
+# Streamlit cache
+.streamlit/
+
+# OS
+.DS_Store
